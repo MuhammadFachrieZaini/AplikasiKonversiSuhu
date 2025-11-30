@@ -1,2 +1,2 @@
 # AplikasiKonversiSuhu
-Latihan1-Muhammad Fachrie Zaini - 19631183
+Tugas2-Muhammad Fachrie Zaini - 19631183
